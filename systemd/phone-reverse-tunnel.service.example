@@ -1,0 +1,23 @@
+[Unit]
+Description=Phone reverse tunnel relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=reverse-tunnel
+Group=reverse-tunnel
+WorkingDirectory=/opt/phone-reverse-tunnel/relay
+ExecStart=/usr/bin/python3 /opt/phone-reverse-tunnel/relay/tunnel_relay.py --bind 0.0.0.0 --public-port 443 --control-port 8443 --cert /etc/letsencrypt/live/YOUR_DOMAIN/fullchain.pem --key /etc/letsencrypt/live/YOUR_DOMAIN/privkey.pem --token REPLACE_WITH_LONG_RANDOM_TOKEN
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/log
+
+[Install]
+WantedBy=multi-user.target

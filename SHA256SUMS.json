@@ -1,0 +1,9 @@
+{
+  "LICENSE": "ec4ab498897ee0d12aa7f8e354f3a7d4fd1baaf9db18dbf99927ffb78bed08ed",
+  "README.md": "df16732f00dc4873bcdc93137eaee5c461bac843080b1c17d1e219fe5adcb5ba",
+  "client/__pycache__/tunnel_client.cpython-313.pyc": "2dc3b2aecd53ba662e218ee121434b74d1a5e727b583eff07671c258c3efa922",
+  "client/tunnel_client.py": "b4d4480db52d32e84ec314ea13f5c9ee527e592d13433fb1e1996e059a000ed4",
+  "relay/__pycache__/tunnel_relay.cpython-313.pyc": "398c1be129d99d1f4235b5ccbda4eeb8dd79b1aa0f1bed1497811ada387af7d2",
+  "relay/tunnel_relay.py": "731acc8630d386d61ad570bf2149f45dd4130618c4ae8beae9d1621ba8dbcfe3",
+  "systemd/phone-reverse-tunnel.service.example": "b5ff421f717a4132d71ba45990fbf751ac8e921a7c14e8ea1a09f1da5ea1832b"
+}
